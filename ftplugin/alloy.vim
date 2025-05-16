@@ -1,4 +1,5 @@
 setlocal noexpandtab
+setlocal commentstring=//\ %s
 
 command! -nargs=0 -buffer AlloyFmt :call alloy#fmt#Format()
 
